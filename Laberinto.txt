@@ -1,0 +1,10 @@
+Laberinto
+Es un programa hecho en pygame en el cual tienes que llegar ala meta para ganar
+En este programa puedes:
+-jugar un ratito
+-Desafiar tus habilidades
+Es un programa en el cual puedes distraerte un poquito jugando.
+Para hacerlo tienes que tener este modulo:
+from pygame import*
+
+Autor: Paolo Palacios Rodriguez
